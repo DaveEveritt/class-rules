@@ -1,10 +1,16 @@
 # Hidden Rules Among Classes
 
-American education specialist Cynthia Payne used a grid of social traits to describe people in three social classes. This is an interactive version with some updated definitions.
+An interactive version of American education specialist Cynthia Payne’s grid of social traits. In her work, these were used to describe the traits of people in three social classes.
 
-However, her work was criticized for sidestepping the deeper reasons behind poverty, and for stereotyping supposed ”class traits”—see the [critique](#critique), and [references](#references).
+However, Payne’s work has been criticized for sidestepping the deeper reasons behind poverty, and stereotyping supposed ”class traits”—see the [critique](#critique), and [references](#references).
 
-This version attempts to avoid unconscious bias by scrambling the “class” categories and allowing multiple choices. Your final score (from 100) for each “social class” is calculated and shown.
+However, this version attempts to correct some of this and avoid unconscious bias by:
+
+- rephrasing some of the traits, 
+- scrambling the three “class” columns
+- allowing multiple choices.
+
+Your final score (from 100) for each “social class” is shown after you’ve made your choices.
 
 ## Critique
 
@@ -25,8 +31,4 @@ This version attempts to avoid unconscious bias by scrambling the “class” ca
 
 ## TO-DO
 
-- [ ] scramble choices
-- [ ] add more from "class-rule-details/grid"
-- [ ] add (i) info definitions
-- [ ] make CSS mobile-first and test
-- [ ] make "about" page
+- [ ] add hover definitions
