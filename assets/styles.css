@@ -17,6 +17,19 @@ h1 { margin-bottom: 0; }
   margin: 0 auto;
   width: 450px;
 }
+.info {
+  display: inline-block;
+  font-size: 50%;
+  width: 1.1em;
+  height: 1.1em;
+  border-radius: 50%;
+  background: rgb(86, 108, 207);
+  color: #FFF;
+  margin-left: .5em;
+  text-decoration: none;
+  font-style: italic;
+  font-family:'Times New Roman', Times, serif;
+}
 .results figure {
   margin: 0 4px;
   display: flex;
