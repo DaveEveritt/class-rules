@@ -11,7 +11,10 @@ label {
   padding: .5em;
   user-select: none;
 }
-h1 { margin-bottom: 0; }
+h1 {
+  margin-bottom: 0;
+  height: 1em;
+}
 .results {
   display: flex;
   margin: 0 auto;
@@ -25,10 +28,13 @@ h1 { margin-bottom: 0; }
   border-radius: 50%;
   background: rgb(86, 108, 207);
   color: #FFF;
-  margin-left: .5em;
+  margin-left: .75em;
   text-decoration: none;
   font-style: italic;
   font-family:'Times New Roman', Times, serif;
+}
+.info:hover {
+  background: rgb(52, 66, 126);
 }
 .results figure {
   margin: 0 4px;
